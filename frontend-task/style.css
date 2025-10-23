@@ -1,0 +1,759 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+  height: 100px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  /* margin-left: 40px; */
+}
+
+.logo img {
+  height: 60px;
+  margin-right: 10px;
+}
+
+
+.nav-links {
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ff1e42;
+}
+
+.quote-btn {
+  background: #ff1e42;
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  box-shadow: 0 0 10px rgba(255, 30, 66, 0.4);
+  transition: all 0.3s;
+}
+
+.quote-btn:hover {
+  background: #e9163a;
+  box-shadow: 0 0 15px rgba(255, 30, 66, 0.6);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(to right, #FFBFCA, #FFE7EB);
+  padding: 80px 60px;
+  min-height: 90vh;
+}
+
+.hero-left {
+  max-width: 600px;
+  gap: 38px;
+  margin-left: 40px;
+  margin-bottom: 110px;
+}
+
+.hero-left h1 {
+  font-size: 60px;
+  font-weight: bolder;
+  color: #111;
+  font-family: "Figtree", sans-serif;
+  /* line-height: 85px; */
+}
+
+.hero-left .highlight {
+  position: relative;
+  font-weight: 700;
+  display: inline-block;
+}
+
+.hero-left .highlight::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px; /* adjust space below text */
+  width: 100%;
+  height: 14px;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 20" preserveAspectRatio="none"><path d="M2,10 C20,15 40,5 60,12 C80,18 100,6 118,10" stroke="%23ff1e42" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat center;
+  background-size: 100% 100%;
+}
+
+.highlight::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -15px;  /* slightly lower than the first line */
+  width: 100%;
+  height: 10px;
+  background-size: 100% 100%;
+  filter: drop-shadow(0 1px 1px rgba(0,0,0,0.1));
+}
+
+.hero-left p {
+  color: #000;
+  margin: 35px 0;
+  line-height: 34px;
+  font-size: 16px;
+  font-family: "Figtree", sans-serif;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 24px;
+}
+
+.btn-outline {
+  width: 280px;
+  text-decoration: none;
+  border: 2px solid #ff1e42;
+  color: #FA1239;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: all 0.3s;
+  background: white;
+  text-shadow: 0 3px 5px rgba(8, 0, 1, 0.5);
+  box-shadow: 0 0 10px rgba(255, 30, 66, 0.5);
+  text-align: center;
+}
+
+.btn-outline:hover {
+  background: #ff1e42;
+  color: #fff;
+  box-shadow: 0 0 10px rgba(255, 30, 66, 0.5);
+}
+
+.btn-solid {
+  width: 240px;
+  text-decoration: none;
+  background: #ff1e42;
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 500;
+  text-shadow: 0 3px 5px rgba(8, 0, 1, 0.5);
+  box-shadow: 0 0 10px rgba(255, 30, 66, 0.5);
+  transition: all 0.3s;
+  text-align: center;
+}
+
+.btn-solid:hover {
+  background: #e9163a;
+  box-shadow: 0 0 15px rgba(255, 30, 66, 0.7);
+}
+
+.hero-right {
+  position: relative;
+   padding-right: 120px;
+}
+
+.image-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 0;
+}
+
+/* 🟣 Add this circle behind the image */
+
+.image-container::before {
+  content: "";
+  position: absolute;
+  width: 580px; /* slightly larger */
+  height: 580px;
+  background-color: #f4c8d0; /* darker pink shade */
+  border-radius: 50%;
+  z-index: 0; /* sits behind the first circle */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.image-container::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  background-color: #FFE7EB;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+
+
+/* 👩‍🎓 The main image */
+.image-container img {
+  height: 720px;
+  border-radius: 10px;
+  position: relative;
+  z-index: 2;
+}
+
+/* ⭐ Rating card */
+.rating-card {
+  position: absolute;
+  left: -50px;
+  bottom: 210px;
+  background: #fff;
+  padding: 20px 15px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  font-size: 14px;
+  z-index: 2;
+}
+
+.rating-card .rating {
+  font-size: 64px;
+  font-weight: bold;
+  font-family: "Inter", sans-serif;;
+  color: #1CB098;
+}
+
+.rating-card .rating-star {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+
+.rating-text {
+  font-size: 24px;
+  font-weight: 500;
+  font-family: "Figtree", sans-serif;;
+}
+/* 🎓 Resume card */
+.resume-card {
+  position: absolute;
+  right: -90px;
+  bottom: 40px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 30px 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  z-index: 3;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.resume-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.resume-icon img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+}
+
+.resume-text h3 {
+  font-size: 30px;
+  font-weight: bolder;
+  color: #000;
+  margin-bottom: 2px;
+  line-height: auto;
+  font-family: "Figtree", sans-serif;
+}
+
+.resume-text p {
+  font-size: 17px;
+  color: #666666;
+  margin: 0;
+  line-height: auto;
+}
+
+
+
+
+.what-you-get {
+  padding: 50px 20px;
+  background: #fff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.what-you-get .container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.section-header .tag {
+  background: #ffe8ed;
+  color: black;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 18px;
+  display: inline-block;
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-family: "Figtree", sans-serif;
+}
+
+.section-header h2 {
+  font-size: 44px;
+  font-weight: 600;
+  color: #111;
+  line-height: 55px;
+  margin-bottom: 50px;
+  font-family: "Figtree", sans-serif;
+}
+
+.section-header .highlight {
+  color: #ff0033;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-between; /* evenly spread cards */
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 20px; /* equal space on left and right */
+  box-sizing: border-box;
+}
+
+.card {
+  width: 298px;
+  height: 400px;
+  background: #fafafa;
+  padding: 20px 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15); /* lighter shadow */
+  /* transition: transform 0.3s ease; */
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 200px;
+  height: 150px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-size: 20;
+  font-weight: 500;
+  margin-bottom: 15px;
+  font-family: "Figtree", sans-serif;
+  line-height: 30px;
+  margin-bottom: 24px;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #595959;
+  line-height: 30px;
+  font-family: "Figtree", sans-serif;
+}
+
+
+@media screen and (max-width: 480px) {
+
+  .hero {
+    background: #FFE3E8;
+  }
+
+  /* --- Navbar --- */
+   .navbar {
+    display: flex;
+    justify-content: space-between; /* logo left, hamburger right */
+    align-items: center;
+    padding: 10px 16px;
+    height: auto;
+    background-color: #fff; /* optional for clarity */
+    position: relative; /* ensure proper stacking */
+    z-index: 1000;
+  }
+
+  /* --- Logo --- */
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .logo img {
+    height: 35px; /* adjust as needed */
+    width: 127px;
+    margin-left: 0;
+  }
+  .nav-links {
+    display: none; /* hidden by default, hamburger menu will toggle */
+  }
+
+  .quote-btn {
+    display: none;
+  }
+
+  /* --- Hero Section --- */
+  .hero {
+    flex-direction: column;
+    padding: 10px 20px;
+    text-align: center;
+  }
+
+  .hero-left {
+    margin: 0 auto 40px;
+  }
+
+  .hero-left h1 {
+    font-size: 34px;
+    font-weight: bold;
+    font-family: "Figtree", sans-serif;
+    line-height: mixed;
+    text-align: center;
+  }
+
+  .highlight {
+    color: #ff1e42;   /* same pink-red as in your buttons */
+    font-weight: 800; 
+    display: inline;
+  }
+
+  .highlight1 {
+    color: #ff1e42;   /* same pink-red as in your buttons */
+    font-weight: 600; 
+    display: inline;
+  }
+
+  .hero-left .highlight::after,
+  .hero-left .highlight::before {
+    display: none !important;
+    content: none !important;
+  }
+
+  .hero-left p {
+     font-size: 16px;
+    line-height: 34px;
+    text-align: center;
+    color: #000;
+    margin: 20px auto;
+    max-width: 90%;
+    font-family: "Figtree", sans-serif;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .btn-solid {
+    width: 240px; /* smaller than Resume Packages */
+  }
+
+  .btn-outline {
+    width: 280px; /* keep Resume Packages button a bit wider */
+  }
+
+  .btn-outline,
+  .btn-solid {
+    font-size: 18px;
+    font-weight: medium;
+    text-shadow: none !important;
+  }
+
+  /* --- Hero Image --- */
+  .hero-right {
+    padding: 0;
+  }
+
+  .image-container::before {
+    width: 320px;
+    height: 320px;
+  }
+
+  .image-container::after {
+    width: 250px;
+    height: 250px;
+  }
+
+  .image-container img {
+    height: 380px;
+  }
+
+  .rating-card {
+    left: -40px;
+    bottom: 100px;
+    padding: 10px;
+    font-size: 12px;
+  }
+
+  .rating-card .rating {
+    font-size: 32px;
+  }
+
+  .rating-text {
+    font-size: 14px;
+  }
+
+  .resume-card {
+    right: -40px;
+    bottom: 10px;
+    padding: 12px;
+  }
+
+  .resume-icon img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .resume-text h3 {
+    font-size: 18px;
+  }
+
+  .resume-text p {
+    font-size: 12px;
+  }
+
+  /* --- What You Get Section --- */
+  .what-you-get {
+    padding: 30px 10px;
+  }
+
+  .section-header .tag {
+    font-size: 18px;
+    padding: 10px 20px;
+    margin-top: 15px;
+  }
+
+  .section-header h2 {
+    font-size: 30px;
+    line-height: 40px;
+    margin-bottom: 20px;
+  }
+
+  .cards {
+    width: 350px;
+    height: 450px;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .card {
+    width: 90%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .card img {
+    width: 200px;
+    height: 149px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: medium;
+    margin-bottom: 20px;
+  }
+
+  .card p {
+    font-size: 18px;
+    line-height: 30px;
+    color: #595959;
+
+  }
+}
+
+
+
+/* --- Hamburger Icon --- */
+.menu-toggle {
+  display: none;              /* hidden by default on desktop */
+  width: 26px;                /* line width */
+  height: 16px;               /* total icon height (controls spacing between lines) */
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer;
+  z-index: 1001;              /* keep above hero content */
+  position: relative;         /* to position correctly inside navbar */
+}
+
+.menu-toggle span {
+  display: block;
+  height: 2px;
+  width: 100%;
+  background-color: #000;     /* black lines */
+  border-radius: 1px;
+}
+
+
+/* --- Mobile Menu Sidebar --- */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 90%;
+  height: 100vh;
+  background: #ffe7eb;
+  box-shadow: -5px 0 20px rgba(0, 0, 0, 0.1);
+  transition: right 0.4s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px;
+}
+
+.mobile-menu.active {
+  right: 0;
+}
+
+/* --- Mobile Header --- */
+.mobile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 10px;
+  margin-bottom: 50px;
+}
+
+.mobile-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mobile-logo img {
+  width: 130.61px;
+  height: 70.62px;
+  margin-top: -35px;
+}
+
+
+.close-btn {
+  font-size: 28px;
+  color: #ff0033;
+  cursor: pointer;
+  margin-top: -35px;
+}
+
+/* --- Mobile Nav Links --- */
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 70px;
+  margin-left: 40px;
+}
+
+.mobile-nav-links a {
+  font-size: 18px;
+  color: #000;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  transition: color 0.3s;
+  margin-left: -30px;
+}
+
+.mobile-nav-links a i {
+  font-size: 20px;
+}
+
+.mobile-nav-links a:hover {
+  color: #ff1e42;
+}
+
+
+/* --- Contact Button --- */
+.mobile-contact-btn {
+  background: #ff1e42;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+  margin-top: auto;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(255, 30, 66, 0.4);
+}
+
+/* --- Show hamburger only on mobile --- */
+@media screen and (max-width: 480px) {
+  .menu-toggle {
+    display: flex;            /* now visible only on mobile */
+  }
+  .nav-links,
+  .quote-btn {
+    display: none;            /* hide desktop nav items */
+  }
+}
+
+/* ensure hamburger is under the mobile menu */
+.menu-toggle {
+  position: relative;      /* required so z-index works */
+  z-index: 1000;           /* lower than mobile menu */
+  display: none;           /* keep hidden on desktop; media query shows it on mobile */
+}
+
+/* make mobile menu visually sit above the hamburger */
+.mobile-menu {
+  position: fixed;         /* already fixed in your CSS; keep it */
+  z-index: 2000;           /* must be higher than .menu-toggle */
+}
+
+/* make close button always above */
+.mobile-header {
+  position: relative;      /* so absolute children are placed correctly */
+}
+.close-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 2100;           /* above the mobile menu and hamburger */
+}
+
+/* hide hamburger when a 'menu-open' class is on body (reliable regardless of DOM order) */
+.menu-open .menu-toggle {
+  display: none !important;
+}
+
+/* mobile show rule (keep your existing one) */
+@media screen and (max-width: 480px) {
+  .menu-toggle { display: flex; } /* shows on mobile only */
+}

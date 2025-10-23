@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company Navbar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <img src="/assests/logo.svg" alt="Company Logo" />
+      </div>
+
+      <nav class="nav-links">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Our Services</a>
+        <a href="#">Pricing</a>
+        <a href="#">FAQ</a>
+      </nav>
+
+      <a href="#" class="quote-btn">Get A Quote</a>
+      <!-- Hamburger Icon -->
+<div class="menu-toggle" id="menu-toggle">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<!-- Mobile Sidebar Menu -->
+<div class="mobile-menu" id="mobile-menu">
+  <div class="mobile-header">
+    <div class="mobile-logo">
+      <img src="/assests/logo.svg" alt="Company Logo" />
+    </div>
+    <span class="close-btn" id="close-btn">✕</span>
+  </div>
+  
+  <nav class="mobile-nav-links">
+    <a href="#"><i class="fas fa-home"><img src="./assests/mdi_home.svg" alt="" srcset=""></i> Home</a>
+    <a href="#"><i class="fas fa-info-circle"><img src="./assests/mdi_about.svg" alt=""></i> About Us</a>
+    <a href="#"><i class="fas fa-briefcase"><img src="./assests/Mask group (1).svg" alt="" srcset=""></i> Our Services</a>
+    <a href="#"><i class="fas fa-tag"><img src="./assests/Mask group (3).svg" alt="" srcset=""></i> Pricing</a>
+    <a href="#"><i class="fas fa-question-circle"><img src="./assests/Mask group (4).svg" alt="" srcset=""></i> FAQ</a>
+  </nav>
+
+  <a href="#" class="mobile-contact-btn">CONTACT US</a>
+</div>
+
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1>
+          Your Resume <br />
+          <span class="highlight">Deserves A Yes </span> Let’s <br />
+          Make It Happen
+        </h1>
+
+        <p>
+          If Your Resume Isn’t Getting Responses, It’s Time For An Upgrade.
+          <!-- <br /> -->
+          Get An ATS-Optimized Resume Crafted By HR Experts To Help You 
+          Land More Interviews. Our Resumes Are Designed To Get Your Foot 
+          In The Door And Place Your Name At The Top Of The Shortlist.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#" class="btn-outline">RESUME PACKAGES</a>
+          <a href="#" class="btn-solid">CONTACT US</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="image-container">
+          <img src="/assests/girl.png" alt="Student" />
+          <div class="rating-card">
+            <span class="rating"> 4.9</span>
+            <div class="rating-star">
+              <p>⭐⭐⭐⭐⭐</p>
+              <p class="rating-text">Instructor Rating</p>
+            </div>
+          </div>
+          <div class="resume-card">
+            <div class="resume-icon">
+              <img src="/assests/cap.svg" alt="Graduation Icon" />
+            </div>
+            <div class="resume-text">
+              <h3>260+</h3>
+              <p>Online Resume<br />Created</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="what-you-get">
+      <div class="container">
+        <div class="section-header">
+          <span class="tag">What You Get</span>
+          <h2>
+            You’re Not Just <span class="highlight1">Another Applicant</span> And
+            Your Resume Shouldn’t Look Like One
+          </h2>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <img src="/assests/card1.png" alt="Resume Format" />
+            <h3>A Resume Format That Gets You Interviews</h3>
+            <p>
+              Get a professionally written, keyword-optimized resume that lands
+              in recruiter inboxes.
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="/assests/card2.png" alt="Cover Letter Style" />
+            <h3>A Cover Letter Style That Stands Out Strong</h3>
+            <p>
+              Stand out with a cover letter that speaks directly to the role and
+              reflects your strengths.
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="/assests/card3.png" alt="LinkedIn Profile" />
+            <h3>A LinkedIn Profile That Works For You</h3>
+            <p>
+              Attract the right eyes, start conversations, and show up in
+              recruiter searches.
+            </p>
+          </div>
+
+          <div class="card">
+            <img src="/assests/card4.png" alt="Interview Strategy" />
+            <h3>An Interview Strategy That Builds Confidence</h3>
+            <p>
+              Interview preparation with real HR professionals so you speak
+              clearly and confidently.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script>
+  const menuToggle = document.getElementById("menu-toggle");
+  const closeBtn = document.getElementById("close-btn");
+  const mobileMenu = document.getElementById("mobile-menu");
+
+  menuToggle.addEventListener("click", () => {
+    mobileMenu.classList.add("active");
+  });
+
+  closeBtn.addEventListener("click", () => {
+    mobileMenu.classList.remove("active");
+  });
+</script>
+
+  </body>
+</html>
